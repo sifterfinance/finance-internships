@@ -2,20 +2,20 @@
 
 Open internships and entry-level roles at banks, asset managers, research shops, trading firms and wealth managers, sorted by deadline. Every link goes to the firm's own posting.
 
-**1196 open roles at 256 firms as of Nov 28, 2026.** Rebuilt every day from the [Sifter jobs board](https://sifter.finance/jobs). A role leaves the list when it closes or comes down from the firm's site.
+**1190 open roles at 255 firms as of Nov 29, 2026.** Rebuilt every day from the [Sifter jobs board](https://sifter.finance/jobs). A role leaves the list when it closes or comes down from the firm's site.
 
 If the list is useful, a star helps other students find it.
 
 ## Contents
 
 - [New this week (117)](#new-this-week-117)
-- [Closing in the next seven days (77)](#closing-in-the-next-seven-days-77)
-- [Summer 2027 finance internships (389)](#summer-2027-finance-internships-389)
+- [Closing in the next seven days (73)](#closing-in-the-next-seven-days-73)
+- [Summer 2027 finance internships (385)](#summer-2027-finance-internships-385)
 - [Summer 2028 finance internships (122)](#summer-2028-finance-internships-122)
 - [Open to first-year students, class of 2030 (41)](#open-to-first-year-students-class-of-2030-41)
-- [Open to sophomores, class of 2029 (196)](#open-to-sophomores-class-of-2029-196)
-- [Other internships (236)](#other-internships-236)
-- [Full-time roles for new graduates (449)](#full-time-roles-for-new-graduates-449)
+- [Open to sophomores, class of 2029 (195)](#open-to-sophomores-class-of-2029-195)
+- [Other internships (235)](#other-internships-235)
+- [Full-time roles for new graduates (448)](#full-time-roles-for-new-graduates-448)
 - [Filter, save and get reminders on Sifter](#filter-save-and-get-reminders-on-sifter)
 - [Ask an AI assistant](#ask-an-ai-assistant)
 - [About this list](#about-this-list)
@@ -142,20 +142,15 @@ If the list is useful, a star helps other students find it.
 | Wealth Enhancement Group | [Wealth Management Intern](https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers/job/Winter-Springs-FL/Intern_R-102867) | Winter Springs, FL | Wealth management |  | Nov 23, 2026 | Rolling |
 | Western Alliance Bank | [2027 Commercial Banking Development Program - Credit Analyst - San Jose, CA - Sponsor Finance](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/San-Jose-CA/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---San-Jose--CA---Sponsor-Finance_R14140) | San Jose, CA | Credit & lending |  | Nov 23, 2026 | Rolling |
 
-## Closing in the next seven days (77)
+## Closing in the next seven days (73)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| UMB | [Fund Accountant Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Milwaukee-WI/Fund-Accountant-Intern_R-8264) | Milwaukee, WI | Accounting & audit |  | Nov 28, 2026 |
 | BDO | [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11775) | Atlanta, GA | Accounting & audit |  | Nov 29, 2026 |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit (Japanese Services Group) – Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Summer-2027/361864) | Multiple | Accounting & audit |  | Nov 29, 2026 |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit (Japanese Services Group) – Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Winter-2028/368640) | Multiple | Accounting & audit |  | Nov 29, 2026 |
-| Fiserv | [2027 Finance & Accounting Internship](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/XMLNAME-2027-Finance---Accounting-Internship---Alpharetta_R-10403556) | Alpharetta, GA | Accounting & audit | 2028, 2029 | Nov 29, 2026 |
 | Jefferies | [U.S. Women in Research Mentorship Program](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2024-Class-of-2029-U-S-Women-in-Research-Mentorship-Program/en-GB) | New York, NY | Equity research | 2029 | Nov 29, 2026 |
-| Santander | [Credit Risk, Leveraged Finance Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Credit-Risk---Leveraged-Finance-Summer-Intern_Req1636233) | New York, NY | Credit & lending |  | Nov 29, 2026 |
 | Santander | [Market Risk Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Market-Risk-Summer-Intern_Req1636216) | New York, NY | Risk & compliance |  | Nov 29, 2026 |
-| Santander | [Operational Risk Management Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Operational-Risk-Management-Summer-Intern_Req1636235) | New York, NY | Risk & compliance |  | Nov 29, 2026 |
-| U.S. Bank | [USD Rates Trading Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/USD-Rates-Analyst_2026-0022674) | Charlotte, NC | Sales & trading |  | Nov 29, 2026 |
 | Wells Fargo | [CIB Markets Program Analyst - Commercial Rates & FX Sales](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHICAGO-IL/CIB-Markets-Program-Analyst---Commercial-Rates---FX-Sales_R-586793) | Chicago, IL | Sales & trading |  | Nov 29, 2026 |
 | Avantis Investors | [Avantis Intern](https://americancentury.wd5.myworkdayjobs.com/AvantisCareers/job/Los-Angeles-California/Avantis-Intern_R0005805) | Los Angeles, CA | Asset management | 2028 | Nov 30, 2026 |
 | Bank of America | [Risk Process Analyst](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Risk-Process-Analyst_26040183-2) | Multiple | Risk & compliance |  | Nov 30, 2026 |
@@ -223,17 +218,15 @@ If the list is useful, a star helps other students find it.
 | TD | [Risk Analyst, Collateral Analytics](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Risk-Analyst--Collateral-Analytics--5841-_R_1523478) | Toronto, ON | Risk & compliance |  | Dec 4, 2026 |
 | Wells Fargo | [Fixed Income Strategy Program Analyst](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHARLOTTE-NC/Fixed-Income-Strategy-Program-Analyst_R-588901) | Charlotte, NC | Sales & trading |  | Dec 4, 2026 |
 | Federal Reserve | [Credit Risk Management Intern (2027 Summer Internship Program)](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Credit-Risk-Management-Intern_R-0000033874) | Atlanta, GA | Risk & compliance |  | Dec 5, 2026 |
+| Manulife | [Summer Intern 2027 - Commercial Mortgage](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Summer-Intern-2027---Commercial-Mortgage_JR26091962) | Montreal, QC | Credit & lending |  | Dec 6, 2026 |
 
-## Summer 2027 finance internships (389)
+## Summer 2027 finance internships (385)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
 | BDO | [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11775) | Atlanta, GA | Accounting & audit |  | Nov 29, 2026 |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit (Japanese Services Group) – Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Summer-2027/361864) | Multiple | Accounting & audit |  | Nov 29, 2026 |
-| Fiserv | [2027 Finance & Accounting Internship](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/XMLNAME-2027-Finance---Accounting-Internship---Alpharetta_R-10403556) | Alpharetta, GA | Accounting & audit | 2028, 2029 | Nov 29, 2026 |
-| Santander | [Credit Risk, Leveraged Finance Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Credit-Risk---Leveraged-Finance-Summer-Intern_Req1636233) | New York, NY | Credit & lending |  | Nov 29, 2026 |
 | Santander | [Market Risk Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Market-Risk-Summer-Intern_Req1636216) | New York, NY | Risk & compliance |  | Nov 29, 2026 |
-| Santander | [Operational Risk Management Summer Intern (2027)](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Operational-Risk-Management-Summer-Intern_Req1636235) | New York, NY | Risk & compliance |  | Nov 29, 2026 |
 | Empower | [Summer 2027 Intern - Financial Sales](https://empower.wd12.myworkdayjobs.com/empower/job/CT-Hartford/Summer-2027-Intern---Financial-Sales--Hartford-_R0062367) | Hartford, CT | Client service & sales | 2028 | Nov 30, 2026 |
 | Empower | [Summer 2027 Intern - Financial Sales](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Financial-Sales--Greenwood-Village--CO-_R0062368) | Greenwood Village, CO | Client service & sales | 2028 | Nov 30, 2026 |
 | KeyBanc Capital Markets | [2027 Summer Analytics and Quantitative Modeling Internship- Cleveland](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Cleveland-OH/XMLNAME-2027-Summer-Analytics-and-Quantitative-Modeling-Internship--Cleveland_R-41380) | Cleveland, OH | Quant | 2028 | Nov 30, 2026 |
@@ -492,7 +485,6 @@ If the list is useful, a star helps other students find it.
 | Galaxy | [2027 Finance (Internal Audit) Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) | New York, NY | Accounting & audit |  | Rolling |
 | Galaxy | [2027 Finance (Treasury) Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004) | New York, NY | Corporate finance |  | Rolling |
 | Galaxy | [2027 FP&A Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004) | New York, NY | Corporate finance |  | Rolling |
-| Galaxy | [2027 Research Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004) | New York, NY | Equity research | 2028 | Rolling |
 | Galaxy | [2027 Sales and Trading Internships](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) | New York, NY | Sales & trading | 2028 | Rolling |
 | Galaxy | [2027 Ventures Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266798004) | New York, NY | Asset management |  | Rolling |
 | GCM Grosvenor | [2027 ARS Research Summer Intern](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/7992997003) | Chicago, IL | Asset management | 2028 | Rolling |
@@ -791,11 +783,10 @@ If the list is useful, a star helps other students find it.
 | Federal Reserve Bank of Chicago | [Summer 2027 Intern-Data Science and Business Analytics](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) | Chicago, IL | Quant | 2028, 2029, 2030 | Rolling |
 | Marsh McLennan | [Marsh Re: Capital & Advisory Intern - New York - College Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/Marsh-Re--Capital---Advisory-Intern---New-York---College-Program-2027_R_374217) | New York, NY | Investment banking | 2028, 2029, 2030 | Rolling |
 
-## Open to sophomores, class of 2029 (196)
+## Open to sophomores, class of 2029 (195)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| Fiserv | [2027 Finance & Accounting Internship](https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/XMLNAME-2027-Finance---Accounting-Internship---Alpharetta_R-10403556) | Alpharetta, GA | Accounting & audit | 2028, 2029 | Nov 29, 2026 |
 | Jefferies | [U.S. Women in Research Mentorship Program](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2024-Class-of-2029-U-S-Women-in-Research-Mentorship-Program/en-GB) | New York, NY | Equity research | 2029 | Nov 29, 2026 |
 | Perella Weinberg Partners | [2028 Restructuring Advisory Summer Analyst – NY](https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1124-2028-Restructuring-Advisory-Summer-Analyst-NY/en-GB) | New York, NY | Investment banking | 2029 | Dec 1, 2026 |
 | BMO | [U.S. Banking Ignite Internship Program - Summer 2027](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/US-Banking-Ignite-Internship-Program---Summer-2027_R260030865-1) | Chicago, IL | Credit & lending | 2029 | Dec 3, 2026 |
@@ -992,11 +983,10 @@ If the list is useful, a star helps other students find it.
 | The Riverside Company | [2027 Summer Internship, Fundraising & Investor Relations](https://job-boards.greenhouse.io/theriversidecompany/jobs/8927520002) | New York, NY | Asset management | 2028, 2029 | Rolling |
 | UVIMCO | [2028 Summer Investment Intern](https://job-boards.greenhouse.io/uvimco/jobs/5486467008) | Charlottesville, VA | Asset management | 2029 | Rolling |
 
-## Other internships (236)
+## Other internships (235)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| UMB | [Fund Accountant Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Milwaukee-WI/Fund-Accountant-Intern_R-8264) | Milwaukee, WI | Accounting & audit |  | Nov 28, 2026 |
 | Jefferies | [U.S. Women in Research Mentorship Program](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2024-Class-of-2029-U-S-Women-in-Research-Mentorship-Program/en-GB) | New York, NY | Equity research | 2029 | Nov 29, 2026 |
 | Avantis Investors | [Avantis Intern](https://americancentury.wd5.myworkdayjobs.com/AvantisCareers/job/Los-Angeles-California/Avantis-Intern_R0005805) | Los Angeles, CA | Asset management | 2028 | Nov 30, 2026 |
 | Fidelity Investments | [Intern, Risk](https://fmr.wd1.myworkdayjobs.com/targeted/job/200-Seaport-Blvd-Boston-MA/Intern--Risk_2135243) | Boston, MA | Risk & compliance |  | Nov 30, 2026 |
@@ -1233,11 +1223,10 @@ If the list is useful, a star helps other students find it.
 | Voya Investment Management | [Summer Student, Real Estate](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Real-Estate_JR0033366) | Atlanta, GA | Asset management |  | Rolling |
 | Wealth Enhancement Group | [Wealth Management Intern](https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers/job/Winter-Springs-FL/Intern_R-102867) | Winter Springs, FL | Wealth management |  | Rolling |
 
-## Full-time roles for new graduates (449)
+## Full-time roles for new graduates (448)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| U.S. Bank | [USD Rates Trading Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/USD-Rates-Analyst_2026-0022674) | Charlotte, NC | Sales & trading |  | Nov 29, 2026 |
 | Wells Fargo | [CIB Markets Program Analyst - Commercial Rates & FX Sales](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHICAGO-IL/CIB-Markets-Program-Analyst---Commercial-Rates---FX-Sales_R-586793) | Chicago, IL | Sales & trading |  | Nov 29, 2026 |
 | Bank of America | [Risk Process Analyst](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Risk-Process-Analyst_26040183-2) | Multiple | Risk & compliance |  | Nov 30, 2026 |
 | John Hancock | [Product & Business Development Analyst- Private Wealth](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Product---Business-Development-Analyst--Private-Wealth_JR26091463) | Boston, MA | Wealth management |  | Nov 30, 2026 |
