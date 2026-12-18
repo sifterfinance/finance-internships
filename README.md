@@ -2,25 +2,25 @@
 
 Open internships and entry-level roles at banks, asset managers, research shops, trading firms and wealth managers, sorted by deadline. Every link goes to the firm's own posting.
 
-**1440 open roles at 252 firms as of Dec 17, 2026.** Rebuilt every day from the [Sifter jobs board](https://sifter.finance/jobs). A role leaves the list when it closes or comes down from the firm's site.
+**1436 open roles at 251 firms as of Dec 18, 2026.** Rebuilt every day from the [Sifter jobs board](https://sifter.finance/jobs). A role leaves the list when it closes or comes down from the firm's site.
 
 If the list is useful, a star helps other students find it.
 
 ## Contents
 
-- [New this week (197)](#new-this-week-197)
+- [New this week (180)](#new-this-week-180)
 - [Closing in the next seven days (73)](#closing-in-the-next-seven-days-73)
-- [Summer 2027 finance internships (405)](#summer-2027-finance-internships-405)
+- [Summer 2027 finance internships (404)](#summer-2027-finance-internships-404)
 - [Summer 2028 finance internships (305)](#summer-2028-finance-internships-305)
 - [Open to first-year students, class of 2030 (28)](#open-to-first-year-students-class-of-2030-28)
-- [Open to sophomores, class of 2029 (363)](#open-to-sophomores-class-of-2029-363)
+- [Open to sophomores, class of 2029 (362)](#open-to-sophomores-class-of-2029-362)
 - [Other internships (236)](#other-internships-236)
-- [Full-time roles for new graduates (494)](#full-time-roles-for-new-graduates-494)
+- [Full-time roles for new graduates (491)](#full-time-roles-for-new-graduates-491)
 - [Filter, save and get reminders on Sifter](#filter-save-and-get-reminders-on-sifter)
 - [Ask an AI assistant](#ask-an-ai-assistant)
 - [About this list](#about-this-list)
 
-## New this week (197)
+## New this week (180)
 
 | Firm | Role | Location | Area | Class of | Opened | Apply by |
 |---|---|---|---|---|---|---|
@@ -204,32 +204,11 @@ If the list is useful, a star helps other students find it.
 | S&P Global | [Summer intern, Marketing](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Marketing_332677) | New York, NY | Other | 2027, 2028 | Dec 11, 2026 | Rolling |
 | TD | [Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912) | Toronto, ON | Investment banking | 2029 | Dec 11, 2026 | Jan 4, 2027 |
 | TD | [Business Management Analyst III](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Business-Management-Analyst-III_R_1523461) | Toronto, ON | Operations |  | Dec 11, 2026 | Jan 15, 2027 |
-| Baird | [Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)](https://baird.wd1.myworkdayjobs.com/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1) | Multiple | Investment banking | 2029 | Dec 10, 2026 | Rolling |
-| BDO | [Assurance Associate - Fall 2027 (Houston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15011) | Houston, TX | Accounting & audit |  | Dec 10, 2026 | Rolling |
-| Capital One | [Intern, Data Scientist - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) | Toronto, ON | Quant |  | Dec 10, 2026 | Rolling |
-| Cerity Partners | [Client Service Associate / New College Graduate 2027](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Albany-Office/Client-Service-Associate---New-College-Graduate-2027_R1088-1) | Albany, NY | Wealth management | 2027 | Dec 10, 2026 | Rolling |
-| Chubb | [Chubb Associate, Underwriting- San Francisco, June 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37447) | San Francisco, CA | Other |  | Dec 10, 2026 | Rolling |
-| CME Group | [Rates and OTC Products Internship - Summer 2027](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Rates-and-OTC-Products-Internship---Summer-2027_35089) | Chicago, IL | Sales & trading |  | Dec 10, 2026 | Rolling |
-| GCM Grosvenor | [2027 Sophomore PE Secondaries Insight Day – Chicago](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8232158003) | Chicago, IL | Asset management | 2029 | Dec 10, 2026 | Dec 17, 2026 |
-| Houlihan Lokey | [2027 Investment Banking Summer Financial Analyst (Class of 2028) – Atlanta Business Services](https://hl.wd1.myworkdayjobs.com/Campus/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Financial-Analyst--Class-of-2028----Atlanta-Business-Services_R2863) | Atlanta, GA | Investment banking | 2028 | Dec 10, 2026 | Rolling |
-| Houlihan Lokey | [Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco](https://hl.wd1.myworkdayjobs.com/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915) | San Francisco, CA | Asset management | 2028 | Dec 10, 2026 | Rolling |
-| Marsh McLennan | [Analyst - Health](https://mmc.wd1.myworkdayjobs.com/MMC/job/Chicago---155-Wacker/Analyst---Health_R_375732) | Multiple | Consulting & economics |  | Dec 10, 2026 | Rolling |
-| Marsh McLennan | [Marsh Re: Risk Analyst - Atlanta - College Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/Atlanta---Lenox/Marsh-Re--Risk-Analyst---Atlanta---College-Program-2027_R_375706) | Atlanta, GA | Risk & compliance | 2027 | Dec 10, 2026 | Rolling |
-| Morgan Stanley | [Client Relationship Analyst](https://morganstanley.eightfold.ai/careers/job/549801837557) | Dallas, TX | Wealth management |  | Dec 10, 2026 | Rolling |
-| Morningstar | [North American CMBS Credit Ratings, Analyst – Chicago](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/North-American-CMBS-Credit-Ratings--Analyst---Chicago_REQ-059427) | Chicago, IL | Credit & lending |  | Dec 10, 2026 | Rolling |
-| Nuveen / TIAA | [Early Talent Internship: Corporate Finance (OCFO - Nuveen Finance)](https://tiaa.wd1.myworkdayjobs.com/Search/job/Charlotte-NC-USA/Early-Talent-Internship--Corporate-Finance--OCFO---Nuveen-Finance-_R261000273-1) | Multiple | Corporate finance | 2028 | Dec 10, 2026 | Rolling |
-| StepStone Group | [Analyst – Business Development, Private Wealth](https://job-boards.greenhouse.io/stepstone/jobs/8474041) | Charlotte, NC | Wealth management |  | Dec 10, 2026 | Rolling |
-| Stifel | [Branch Intern](https://careers-stifel.icims.com/jobs/13391/branch-intern/job) | Garden City, NY | Wealth management |  | Dec 10, 2026 | Rolling |
-| Western Alliance Bank | [2027 Commercial Banking Development Program - Credit Analyst - Phoenix, AZ - Lending Operations](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---Phoenix--AZ---Lending-Operations_R13903) | Phoenix, AZ | Credit & lending |  | Dec 10, 2026 | Rolling |
 
 ## Closing in the next seven days (73)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260031167-1) | Chicago, IL | Other |  | Dec 17, 2026 |
-| Deloitte | [Internal Services - Analyst - Finance Strategy & Transformation - Summer/Fall 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Analyst-Finance-Strategy-Transformation-Summer-Fall-2027/362437) | New York, NY | Corporate finance | 2027 | Dec 17, 2026 |
-| GCM Grosvenor | [2027 Sophomore PE Secondaries Insight Day – Chicago](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8232158003) | Chicago, IL | Asset management | 2029 | Dec 17, 2026 |
-| RBC Royal Bank | [Pension Analyst - Terminations](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MISSISSAUGA-Ontario-Canada/Pension-Analyst---Terminations_R-0000190980-1) | Mississauga, ON | Operations |  | Dec 17, 2026 |
 | Charles Schwab | [Specialist, Finance Rotation Program](https://career-schwab.icims.com/jobs/132712/specialist%2c-finance-rotation-program/job) | Multiple | Corporate finance |  | Dec 18, 2026 |
 | Houlihan Lokey | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029)](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/XMLNAME-2028-Summer-Financial-Analyst---Capital-Solutions--Class-of-2029----Los-Angeles-Private-Debt-Advisory_R3689) | Los Angeles, CA | Investment banking | 2029 | Dec 18, 2026 |
 | Houlihan Lokey | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029)](https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2028-Summer-Financial-Analyst---Capital-Solutions--Class-of-2029----New-York-Private-Debt-Advisory_R3688) | New York, NY | Investment banking | 2029 | Dec 18, 2026 |
@@ -299,12 +278,15 @@ If the list is useful, a star helps other students find it.
 | SMBC | [2028 Summer Intern Program – Lending Management Group](https://smbc.recsolu.com/jobs/vwwRZ_szo_3rYdBS1_VAxw?job_board_id=eaXXV_6DqjCnE-NZ7B8R6A) | New York, NY | Credit & lending | 2029 | Dec 23, 2026 |
 | SMBC | [2028 Summer Intern Program – Structured Finance Solutions](https://smbc.recsolu.com/jobs/JOeEDsN1Od0hFbRNWnXr4Q?job_board_id=eaXXV_6DqjCnE-NZ7B8R6A) | New York, NY | Credit & lending | 2029 | Dec 23, 2026 |
 | JLL | [Capital Markets Summer 2027 Internship - Tampa, FL](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Tampa-FL/Capital-Markets-Summer-2027-Internship---Tampa--FL_REQ532419) | Tampa, FL | Investment banking |  | Dec 24, 2026 |
+| BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810) | Chicago, IL | Operations |  | Dec 25, 2026 |
+| RBC Royal Bank | [Client Advisor Intern](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/WINDSOR-Ontario-Canada/Client-Advisor-Intern_R-0000194855) | Windsor, ON | Client service & sales |  | Dec 25, 2026 |
+| Santander | [2027 Marketing Summer Analyst - Boston](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Marketing-Summer-Analyst---Boston_Req1642049) | Boston, MA | Other | 2027, 2028 | Dec 25, 2026 |
+| Santander | [2027 Marketing Summer Analyst - New York](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Marketing-Summer-Analyst---New-York_Req1642045) | New York, NY | Other | 2027, 2028 | Dec 25, 2026 |
 
-## Summer 2027 finance internships (405)
+## Summer 2027 finance internships (404)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| GCM Grosvenor | [2027 Sophomore PE Secondaries Insight Day – Chicago](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8232158003) | Chicago, IL | Asset management | 2029 | Dec 17, 2026 |
 | John Hancock | [Summer Intern 2027 - Client Relations Management Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Client-Relations-Management-Intern_JR26120155) | Toronto, ON | Client service & sales |  | Dec 18, 2026 |
 | John Hancock | [Summer Intern 2027 - Fixed Income Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Summer-Intern-2027---Fixed-Income-Intern_JR26120326) | Boston, MA | Asset management |  | Dec 18, 2026 |
 | State Street | [State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) | Boston, MA | Risk & compliance |  | Dec 18, 2026 |
@@ -1053,11 +1035,10 @@ If the list is useful, a star helps other students find it.
 | Federal Reserve Bank of Chicago | [Summer 2027 Intern-Data Science and Business Analytics](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) | Chicago, IL | Quant | 2028, 2029, 2030 | Rolling |
 | Marsh McLennan | [Marsh Re: Capital & Advisory Intern - New York - College Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/Marsh-Re--Capital---Advisory-Intern---New-York---College-Program-2027_R_374217) | New York, NY | Investment banking | 2028, 2029, 2030 | Rolling |
 
-## Open to sophomores, class of 2029 (363)
+## Open to sophomores, class of 2029 (362)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| GCM Grosvenor | [2027 Sophomore PE Secondaries Insight Day – Chicago](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8232158003) | Chicago, IL | Asset management | 2029 | Dec 17, 2026 |
 | Houlihan Lokey | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029)](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/XMLNAME-2028-Summer-Financial-Analyst---Capital-Solutions--Class-of-2029----Los-Angeles-Private-Debt-Advisory_R3689) | Los Angeles, CA | Investment banking | 2029 | Dec 18, 2026 |
 | Houlihan Lokey | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029)](https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2028-Summer-Financial-Analyst---Capital-Solutions--Class-of-2029----New-York-Private-Debt-Advisory_R3688) | New York, NY | Investment banking | 2029 | Dec 18, 2026 |
 | Houlihan Lokey | [2028 Summer Financial Analyst - Financial Restructuring (Class of 2029)](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/XMLNAME-2028-Summer-Financial-Analyst---Financial-Restructuring--Class-of-2029----Los-Angeles_R3680) | Los Angeles, CA | Investment banking | 2029 | Dec 18, 2026 |
@@ -1662,13 +1643,10 @@ If the list is useful, a star helps other students find it.
 | Voya Investment Management | [Summer Student, Real Estate](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Real-Estate_JR0033366) | Atlanta, GA | Asset management |  | Rolling |
 | Voya Investment Management | [Treasury and Capital Management Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Treasury-and-Capital-Management-Intern_JR0033513) | New York, NY | Corporate finance |  | Rolling |
 
-## Full-time roles for new graduates (494)
+## Full-time roles for new graduates (491)
 
 | Firm | Role | Location | Area | Class of | Apply by |
 |---|---|---|---|---|---|
-| BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260031167-1) | Chicago, IL | Other |  | Dec 17, 2026 |
-| Deloitte | [Internal Services - Analyst - Finance Strategy & Transformation - Summer/Fall 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Analyst-Finance-Strategy-Transformation-Summer-Fall-2027/362437) | New York, NY | Corporate finance | 2027 | Dec 17, 2026 |
-| RBC Royal Bank | [Pension Analyst - Terminations](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/MISSISSAUGA-Ontario-Canada/Pension-Analyst---Terminations_R-0000190980-1) | Mississauga, ON | Operations |  | Dec 17, 2026 |
 | Charles Schwab | [Specialist, Finance Rotation Program](https://career-schwab.icims.com/jobs/132712/specialist%2c-finance-rotation-program/job) | Multiple | Corporate finance |  | Dec 18, 2026 |
 | PNC | [Implementation Analyst - Treasury Management](https://pnc.wd5.myworkdayjobs.com/External/job/Home-Location-NY-NYH01/Implementation-Analyst---Treasury-Management_R242240-1) | Remote | Operations |  | Dec 18, 2026 |
 | RBC Royal Bank | [Analyst/ Associate, Global Investment Banking - Project Advisory & Finance](https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/CALGARY-Alberta-Canada/Analyst--Associate--Global-Investment-Banking---Project-Advisory---Finance_R-0000194104) | Calgary, AB | Investment banking |  | Dec 18, 2026 |
